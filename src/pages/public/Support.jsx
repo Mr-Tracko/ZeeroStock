@@ -278,22 +278,22 @@ const SupportPage = () => {
                 </CardTitle>
               </CardHeader>
               <CardContent className="space-y-3">
-                <a href="#" className="flex items-center text-green-300 hover:text-green-200 transition-colors">
+                <a href="/" className="flex items-center text-green-300 hover:text-green-200 transition-colors">
                   <FileText className="h-4 w-4 mr-2" />
                   User Guide
                   <ExternalLink className="h-3 w-3 ml-auto" />
                 </a>
-                <a href="#" className="flex items-center text-green-300 hover:text-green-200 transition-colors">
+                <a href="/" className="flex items-center text-green-300 hover:text-green-200 transition-colors">
                   <Video className="h-4 w-4 mr-2" />
                   Video Tutorials
                   <ExternalLink className="h-3 w-3 ml-auto" />
                 </a>
-                <a href="#" className="flex items-center text-green-300 hover:text-green-200 transition-colors">
+                <a href="/" className="flex items-center text-green-300 hover:text-green-200 transition-colors">
                   <Download className="h-4 w-4 mr-2" />
                   Mobile App
                   <ExternalLink className="h-3 w-3 ml-auto" />
                 </a>
-                <a href="#" className="flex items-center text-green-300 hover:text-green-200 transition-colors">
+                <a href="/" className="flex items-center text-green-300 hover:text-green-200 transition-colors">
                   <Shield className="h-4 w-4 mr-2" />
                   Security Guide
                   <ExternalLink className="h-3 w-3 ml-auto" />

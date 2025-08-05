@@ -223,7 +223,7 @@ const RegisterPage = () => {
 
           <p className="mt-6 text-center text-sm text-green-100">
             Already have an account?{' '}
-            <a href="#" className="text-green-400 hover:text-green-300 hover:underline font-medium transition-colors" onClick={() => navigate('/login')}>
+            <a className="text-green-400 hover:text-green-300 hover:underline font-medium transition-colors" onClick={() => navigate('/login')}>
               Login
             </a>
           </p>

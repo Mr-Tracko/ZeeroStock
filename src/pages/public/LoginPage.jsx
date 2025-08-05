@@ -5,6 +5,7 @@ import { Input } from '../../components/ui/input';
 import { Label } from '../../components/ui/label';
 import { Button } from '../../components/ui/button';
 import { Checkbox } from '../../components/ui/checkbox';
+// import { useNavigate } from 'react-router-dom';
 
 const LoginPage = () => {
   const navigate = useNavigate(); // Initialize the navigate function for static links
@@ -57,7 +58,7 @@ const LoginPage = () => {
                 />
                 <Label htmlFor="remember-me" className="text-sm text-green-100">Remember me</Label>
               </div>
-              <a href="/forgot-password" className="text-sm text-green-400 hover:text-green-300 hover:underline transition-colors" onClick={() => navigate('/forgot-password')}>
+              <a className="text-sm text-green-400 hover:text-green-300 hover:underline transition-colors" onClick={() => navigate('/forgot-password')}>
                 Forgot Password?
               </a>
             </div>
@@ -102,7 +103,7 @@ const LoginPage = () => {
 
           <p className="mt-6 text-center text-sm text-green-100">
             Don't have an account?{' '}
-            <a href="/register" className="text-green-400 hover:text-green-300 hover:underline font-medium transition-colors" onClick={() => navigate('/register')}>
+            <a className="text-green-400 hover:text-green-300 hover:underline font-medium transition-colors" onClick={() => navigate('/register')}>
               Sign up
             </a>
           </p>

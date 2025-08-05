@@ -22,10 +22,10 @@ const Footer = () => {
             </p>
             <div className="flex space-x-4 mt-4">
               {/* Social Media Icons using Lucide React */}
-              <a href="#" className="text-gray-400 hover:text-white transition-colors duration-200" aria-label="LinkedIn">
+              <a className="text-gray-400 hover:text-white transition-colors duration-200" aria-label="LinkedIn">
                 <Linkedin className="h-6 w-6" /> {/* Lucide LinkedIn Icon */}
               </a>
-              <a href="#" className="text-gray-400 hover:text-white transition-colors duration-200" aria-label="Twitter">
+              <a className="text-gray-400 hover:text-white transition-colors duration-200" aria-label="Twitter">
                 <Twitter className="h-6 w-6" /> {/* Lucide Twitter Icon */}
               </a>
               {/* You can add more social media icons here, e.g., <Facebook className="h-6 w-6" /> */}
