@@ -12,17 +12,15 @@ const LoginPage = () => {
 
   return (
     <div className="flex items-center justify-center min-h-[calc(100vh-64px)] bg-gray-900 p-4">
-      <Card className="w-full max-w-sm rounded-2xl shadow-xl shadow-green-500/10 border border-gray-800 bg-gray-800">
+      <Card className="w-full max-w-sm rounded-2xl shadow-xl shadow-green-500/10 border border-gray-800 bg-white">
         <CardHeader className="text-center pb-4 pt-8">
-          {/* Logo with geometric design matching the dark theme */}
           <div className="flex justify-center mb-6">
-            <div className="relative">
-              <div className="w-12 h-12 bg-gradient-to-br from-green-400 to-green-600 rounded-lg transform rotate-12 absolute shadow-lg shadow-green-500/30"></div>
-              <div className="w-12 h-12 bg-gradient-to-br from-green-500 to-green-400 rounded-lg transform -rotate-12 shadow-lg shadow-green-500/30"></div>
-            </div>
+            <a href="/" className="flex items-center space-x-3">
+              <img src="/logo3.png" alt="Logo" className="w-42 h-20 object-contain mt-0" />
+            </a>
           </div>
-          <CardTitle className="text-2xl font-bold text-white mb-2">Welcome Back</CardTitle>
-          <CardDescription className="text-green-100 text-sm">
+          <CardTitle className="text-2xl font-bold text-gray-900 mb-2">Welcome Back</CardTitle>
+          <CardDescription className="text-gray-800 text-sm">
             Sign in to your B2B marketplace account
           </CardDescription>
         </CardHeader>
@@ -30,7 +28,7 @@ const LoginPage = () => {
           {/* Static form structure - no state or event handlers */}
           <form className="space-y-5">
             <div className="space-y-2">
-              <Label htmlFor="email" className="text-sm font-medium text-green-200">Email Address</Label>
+              <Label htmlFor="email" className="text-sm font-medium text-green-900">Email Address</Label>
               <Input
                 id="email"
                 type="email"
@@ -40,7 +38,7 @@ const LoginPage = () => {
               />
             </div>
             <div className="space-y-2">
-              <Label htmlFor="password" className="text-sm font-medium text-green-200">Password</Label>
+              <Label htmlFor="password" className="text-sm font-medium text-green-900">Password</Label>
               <Input
                 id="password"
                 type="password"
@@ -56,15 +54,15 @@ const LoginPage = () => {
                   id="remember-me"
                   className="rounded border-gray-600 data-[state=checked]:bg-green-600 data-[state=checked]:border-green-600"
                 />
-                <Label htmlFor="remember-me" className="text-sm text-green-100">Remember me</Label>
+                <Label htmlFor="remember-me" className="text-sm text-green-900">Remember me</Label>
               </div>
-              <a className="text-sm text-green-400 hover:text-green-300 hover:underline transition-colors" onClick={() => navigate('/forgot-password')}>
+              <a className="text-sm text-green-900 hover:text-green-300 hover:underline transition-colors" onClick={() => navigate('/forgot-password')}>
                 Forgot Password?
               </a>
             </div>
 
             {/* Sign In Button with green gradient */}
-            <Button type="button" className="w-full bg-gradient-to-r from-green-600 to-green-500 hover:from-green-700 hover:to-green-600 text-white rounded-lg py-3 text-base font-semibold shadow-lg shadow-green-500/20 hover:shadow-xl hover:shadow-green-500/30 transition-all duration-200 mt-6">
+            <Button type="button" className="w-full bg-gradient-to-r from-gray-700 to-gray-900 hover:from-green-700 hover:to-green-600 text-white rounded-lg py-3 text-base font-semibold shadow-lg shadow-green-500/20 hover:shadow-xl hover:shadow-green-500/30 transition-all duration-200 mt-6">
               Sign In
             </Button>
           </form>
@@ -86,7 +84,7 @@ const LoginPage = () => {
             </Button> */}
             <Button
               variant="outline"
-              className="w-full rounded-lg py-3 text-base border border-gray-700 bg-gray-700/50 text-green-100 hover:bg-gray-700 hover:border-gray-600 transition-colors duration-200 flex items-center justify-center"
+              className="w-full rounded-lg py-3 text-base border border-gray-700 bg-gray-900 text-white hover:bg-gray-700 hover:border-gray-600 transition-colors duration-200 flex items-center justify-center"
             >
               <img src="./google3.png" alt="Google" className="h-5 w-5 mr-3" />
               Google
@@ -94,16 +92,16 @@ const LoginPage = () => {
 
             <Button
               variant="outline"
-              className="w-full rounded-lg py-3 text-base border border-gray-700 bg-gray-700/50 text-green-100 hover:bg-gray-700 hover:border-gray-600 transition-colors duration-200 flex items-center justify-center"
+              className="w-full rounded-lg py-3 text-base border border-gray-700 bg-gray-900 text-white hover:bg-gray-700 hover:border-gray-600 transition-colors duration-200 flex items-center justify-center"
             >
               <img src="./microsoft2.png" alt="Google" className="h-5 w-5 mr-3" />
               Microsoft
             </Button>
           </div>
 
-          <p className="mt-6 text-center text-sm text-green-100">
+          <p className="mt-6 text-center text-sm text-gray-900">
             Don't have an account?{' '}
-            <a className="text-green-400 hover:text-green-300 hover:underline font-medium transition-colors" onClick={() => navigate('/register')}>
+            <a className="text-green-800 hover:text-green-300 hover:underline font-medium transition-colors" onClick={() => navigate('/register')}>
               Sign up
             </a>
           </p>

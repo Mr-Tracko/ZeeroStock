@@ -81,18 +81,16 @@ const RegisterPage = () => {
   };
 
   return (
-    <div className="flex items-center justify-center min-h-[calc(100vh-64px)] bg-gray-900 p-4">
-      <Card className="w-full max-w-md rounded-2xl shadow-xl shadow-green-500/10 border border-gray-800 bg-gray-800">
+    <div className="flex items-center justify-center min-h-[calc(100vh-64px)] bg-gray-800 p-4">
+      <Card className="w-full max-w-md rounded-2xl shadow-xl shadow-green-500/10 border border-gray-800 bg-white">
         <CardHeader className="text-center pb-4 pt-8">
-          {/* Logo with geometric design matching the dark theme */}
           <div className="flex justify-center mb-6">
-            <div className="relative">
-              <div className="w-12 h-12 bg-gradient-to-br from-green-400 to-green-600 rounded-lg transform rotate-12 absolute shadow-lg shadow-green-500/30"></div>
-              <div className="w-12 h-12 bg-gradient-to-br from-green-500 to-green-400 rounded-lg transform -rotate-12 shadow-lg shadow-green-500/30"></div>
-            </div>
+            <a href="/" className="flex items-center space-x-3">
+              <img src="/logo3.png" alt="Logo" className="w-42 h-20 object-contain mt-0" />
+            </a>
           </div>
           <CardTitle className="text-2xl font-bold text-white mb-2">Create Your Account</CardTitle>
-          <CardDescription className="text-green-100 text-sm">
+          <CardDescription className="text-gray-900 text-sm font-bold">
             Join ZeeroStock to unlock capital or find excess inventory
           </CardDescription>
         </CardHeader>
@@ -100,67 +98,67 @@ const RegisterPage = () => {
         <CardContent className="px-8 pb-8">
           <form className="space-y-5" onSubmit={handleSubmit}>
             {error && (
-              <div className="bg-red-900/20 border border-red-700/50 text-red-300 px-4 py-3 rounded-md text-sm">
+              <div className="bg-white text-gray-900 border border-red-700/50 px-4 py-3 rounded-md text-sm">
                 {error}
               </div>
             )}
 
             <div className="space-y-2">
-              <Label htmlFor="email" className="text-sm font-medium text-green-200">Email Address</Label>
+              <Label htmlFor="email" className="text-sm font-medium text-green-800">Email Address</Label>
               <Input
                 id="email"
                 type="email"
                 placeholder="Enter your email"
                 required
-                className="rounded-lg border-gray-700 bg-gray-700 text-white placeholder:text-gray-400 focus:border-green-400 focus:ring-green-400/50 h-11"
+                className="rounded-lg border-gray-700 bg-white text-green-800 placeholder:text-gray-400 focus:border-green-400 focus:ring-green-400/50 h-11"
                 value={formData.email}
                 onChange={(e) => handleInputChange('email', e.target.value)}
               />
             </div>
 
             <div className="space-y-2">
-              <Label htmlFor="password" className="text-sm font-medium text-green-200">Password</Label>
+              <Label htmlFor="password" className="text-sm font-medium text-green-800">Password</Label>
               <Input
                 id="password"
                 type="password"
                 placeholder="Create a password"
                 required
-                className="rounded-lg border-gray-700 bg-gray-700 text-white placeholder:text-gray-400 focus:border-green-400 focus:ring-green-400/50 h-11"
+                className="rounded-lg border-gray-700 bg-white text-gray-900 placeholder:text-gray-400 focus:border-green-400 focus:ring-green-400/50 h-11"
                 value={formData.password}
                 onChange={(e) => handleInputChange('password', e.target.value)}
               />
             </div>
 
             <div className="space-y-2">
-              <Label htmlFor="confirm-password" className="text-sm font-medium text-green-200">Confirm Password</Label>
+              <Label htmlFor="confirm-password" className="text-sm font-medium text-green-800">Confirm Password</Label>
               <Input
                 id="confirm-password"
                 type="password"
                 placeholder="Confirm your password"
                 required
-                className="rounded-lg border-gray-700 bg-gray-700 text-white placeholder:text-gray-400 focus:border-green-400 focus:ring-green-400/50 h-11"
+                className="rounded-lg border-gray-700 bg-white text-gray-900 placeholder:text-gray-400 focus:border-green-400 focus:ring-green-400/50 h-11"
                 value={formData.confirmPassword}
                 onChange={(e) => handleInputChange('confirmPassword', e.target.value)}
               />
             </div>
 
             <div className="space-y-2">
-              <Label htmlFor="account-type" className="text-sm font-medium text-green-200">Account Type</Label>
+              <Label htmlFor="account-type" className="text-sm font-medium text-green-800">Account Type</Label>
               <Select onValueChange={handleAccountTypeChange} value={formData.accountType}>
-                <SelectTrigger id="account-type" className="rounded-lg border-gray-700 bg-gray-700 text-white h-11">
+                <SelectTrigger id="account-type" className="rounded-lg border-gray-700 bg-white text-white h-11">
                   <SelectValue placeholder="Select account type" />
                 </SelectTrigger>
-                <SelectContent className="bg-gray-800 border-gray-700">
-                  <SelectItem value="admin" className="text-white hover:bg-gray-700 focus:bg-gray-700">As a Admin</SelectItem>
-                  <SelectItem value="seller" className="text-white hover:bg-gray-700 focus:bg-gray-700">As a Seller</SelectItem>
-                  <SelectItem value="buyer" className="text-white hover:bg-gray-700 focus:bg-gray-700">As a Buyer</SelectItem>
+                <SelectContent className="bg-white border-gray-700">
+                  <SelectItem value="admin" className="text-gray-900 hover:bg-gray-700 focus:bg-gray-700">As a Admin</SelectItem>
+                  <SelectItem value="seller" className="text-gray-900 hover:bg-gray-700 focus:bg-gray-700">As a Seller</SelectItem>
+                  <SelectItem value="buyer" className="text-gray-900 hover:bg-gray-700 focus:bg-gray-700">As a Buyer</SelectItem>
                 </SelectContent>
               </Select>
             </div>
 
             {showAdminKey && (
               <div className="space-y-2">
-                <Label htmlFor="admin-key" className="text-sm font-medium text-green-200">Admin Secret Key</Label>
+                <Label htmlFor="admin-key" className="text-sm font-medium text-green-800">Admin Secret Key</Label>
                 <Input
                   id="admin-key"
                   type="password"
@@ -183,7 +181,7 @@ const RegisterPage = () => {
                 checked={formData.termsAccepted}
                 onCheckedChange={(checked) => handleInputChange('termsAccepted', checked)}
               />
-              <Label htmlFor="terms" className="text-sm text-green-100">
+              <Label htmlFor="terms" className="text-sm text-green-800">
                 I agree to the <a href="#" className="text-green-400 hover:text-green-300 hover:underline transition-colors">Terms & Conditions</a>
               </Label>
             </div>
@@ -206,7 +204,7 @@ const RegisterPage = () => {
           <div className="flex flex-col space-y-3">
             <Button
               variant="outline"
-              className="w-full rounded-lg py-3 text-base border border-gray-700 bg-gray-700/50 text-green-100 hover:bg-gray-700 hover:border-gray-600 transition-colors duration-200 flex items-center justify-center"
+              className="w-full rounded-lg py-3 text-base border border-gray-700 bg-gray-900 text-green-100 hover:bg-gray-700 hover:border-gray-600 transition-colors duration-200 flex items-center justify-center"
             >
               <img src="./google3.png" alt="Google" className="h-5 w-5 mr-3" />
               Google
@@ -214,7 +212,7 @@ const RegisterPage = () => {
 
             <Button
               variant="outline"
-              className="w-full rounded-lg py-3 text-base border border-gray-700 bg-gray-700/50 text-green-100 hover:bg-gray-700 hover:border-gray-600 transition-colors duration-200 flex items-center justify-center"
+              className="w-full rounded-lg py-3 text-base border border-gray-700 bg-gray-900 text-green-100 hover:bg-gray-700 hover:border-gray-600 transition-colors duration-200 flex items-center justify-center"
             >
               <img src="./microsoft2.png" alt="Google" className="h-5 w-5 mr-3" />
               Microsoft

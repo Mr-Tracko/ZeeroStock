@@ -27,7 +27,7 @@ const Navbar = () => {
         <div className="flex-shrink-0">
           <a href="/" className="flex items-center space-x-3">
             {/* Logo image from public folder */}
-            <img src="/logo_bg.png" alt="Logo" className="w-42 h-20 object-contain mt-0" />
+            <img src="/logo3.png" alt="Logo" className="w-42 h-10 object-contain" />
             <span className="text-white font-bold text-xl">ZeeroStock</span>
           </a>
         </div>
