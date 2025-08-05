@@ -1,3 +1,4 @@
+
 import React, { useState } from 'react';
 import { 
   MessageCircle, 
@@ -17,7 +18,10 @@ import {
   Download,
   ExternalLink,
   Users,
-  Shield
+  Shield,
+  Linkedin,
+  Twitter,
+  Instagram
 } from 'lucide-react';
 
 const SupportPage = () => {
@@ -165,6 +169,37 @@ const SupportPage = () => {
             <p className="text-xl text-gray-300 max-w-2xl mx-auto">
               Get help with your industrial marketplace experience. We're here to support your business growth.
             </p>
+            
+            {/* Social Media Links */}
+            <div className="flex justify-center space-x-6 mt-6">
+              <a 
+                href="https://www.linkedin.com/company/zeerostock-ventures/" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="text-gray-400 hover:text-white transition-colors duration-200" 
+                aria-label="LinkedIn"
+              >
+                <Linkedin className="h-6 w-6" />
+              </a>
+              <a 
+                href="https://www.instagram.com/zeerostock_ventures" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="text-gray-400 hover:text-white transition-colors duration-200" 
+                aria-label="Instagram"
+              >
+                <Instagram className="h-6 w-6" />
+              </a>
+              <a 
+                href="https://x.com/zeerostock?s=11" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="text-gray-400 hover:text-white transition-colors duration-200" 
+                aria-label="X (Twitter)"
+              >
+                <Twitter className="h-6 w-6" />
+              </a>
+            </div>
           </div>
         </div>
       </div>
